@@ -7,6 +7,20 @@
 A PowerShell automation project designed to streamline Windows system information collection, process analysis, disk storage reporting, and large-file identification.
 
 This project demonstrates practical automation and reporting skills applicable to systems administration, endpoint management, and IT operations.
+## Project Demonstration
+
+### Consolidated HTML Report
+
+The following screenshot demonstrates the automated system health and storage report generated in my personal Windows 11 virtual lab.
+
+![Windows System Health and Storage Report](SystemHealthReport-Redacted.png)
+
+### PowerShell Script Execution
+
+[View PowerShell execution screenshot](PowerShell-Execution-Redacted.png)
+
+Screenshots have been redacted to protect personal information.
+
 
 ## Key Features
 
